@@ -1,0 +1,10 @@
+net/codejava/speedcalculation/AccelerationCalculator.class
+net/codejava/speedcalculation/Calculation.class
+net/codejava/HistoryServlet.class
+net/codejava/speedcalculation/resources/JakartaEE11Resource.class
+net/codejava/speedcalculation/DatabaseConnection.class
+net/codejava/DeleteHistoryServlet.class
+net/codejava/speedcalculation/JakartaRestConfiguration.class
+net/codejava/SpeedCalculationServlet.class
+net/codejava/speedcalculation/CalculationDAO.class
+net/codejava/speedcalculation/VehicleDAO.class
